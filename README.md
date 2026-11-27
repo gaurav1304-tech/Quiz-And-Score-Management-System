@@ -6,13 +6,10 @@
 Build a command-line quiz application that presents multiple-choice questions and calculates the participant's score.
 
 ## 2. Team Details
-| Field | Details |
-| --- | --- |
-| Batch | Batch 01 *(update)* |
-| Team No. | Team 01 *(update)* |
+| Batch    | 39 |
+| Team No. | --- |
 | Member 1 | Gaurav Chauhan (SAP ID: 590037024) |
-| Member 2 | *(add name and SAP ID)* |
-| Member 3 | *(add name and SAP ID)* |
+| Member 2 | Rishikesh Vennamaneni (SAP ID: 590037914) |
 
 ## 3. Objectives
 - Apply basic C concepts (variables, `if/else`, `switch`, loops, arrays, functions) to a real problem.
